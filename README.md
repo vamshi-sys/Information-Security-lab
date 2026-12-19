@@ -133,7 +133,7 @@ Received from server: Connection established! Welcome to the server
 
 ## Author
 
-Charan
+M.VAMSHI
 
 
 
@@ -277,7 +277,7 @@ This project helps understand the basic concepts of Python socket programming an
 
 ## 👨‍💻 Author
 
-**Charan**
+**M.VAMSHI**
 
 
 
@@ -365,7 +365,7 @@ This project demonstrates the basic working of the Caesar Cipher encryption tech
 
 ## Author
 
-**Charan**
+**M.VAMSHI**
 
 
 
@@ -458,7 +458,7 @@ This project demonstrates the working of the Hill Cipher encryption technique us
 
 ## Author
 
-**Charan**
+**M.VAMSHI**
 
 
 
@@ -553,7 +553,7 @@ This project demonstrates the Playfair Cipher decryption technique using Python.
 
 ## Author
 
-**Charan**
+**M.VAMSHI**
 
 
 
@@ -683,4 +683,4 @@ This project demonstrates how to encrypt and decrypt data using the DES algorith
 
 ## Author
 
-**Charan**
+**M.VAMSHI**
